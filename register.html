@@ -9,18 +9,20 @@
     <form action="/register" method="POST">
       <fieldset>
         <legend>ข้อมูลส่วนตัว</legend>
-        <label for="fname">ชื่อจริง:</label>
-        <input type="text" id="fname" name="firstname" required />
+        <legend>
+          <label for="fname">ชื่อจริง:</label>
+          <input type="text" id="fname" name="firstname" required />
 
-        <label for="lname">นามสกุล:</label>
-        <input type="text" id="lname" name="lastname" required />
+          <label for="lname">นามสกุล:</label>
+          <input type="text" id="lname" name="lastname" required />
+        </legend>
+        <legend>
+          <label for="email">อีเมลล์:</label>
+          <input type="email" id="email" name="email" required />
 
-        <label for="email">อีเมลล์:</label>
-        <input type="email" id="email" name="email" required />
-
-        <label for="birthdate">วันเกิด:</label>
-        <input type="date" id="birthdate" name="birthdate" />
-
+          <label for="birthdate">วันเกิด:</label>
+          <input type="date" id="birthdate" name="birthdate" />
+        </legend>
         <fieldset>
           <input type="radio" id="male" name="gender" value="male" />
           <label for="male">ชาย</label>
